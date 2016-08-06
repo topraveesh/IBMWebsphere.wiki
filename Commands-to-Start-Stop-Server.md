@@ -8,5 +8,6 @@ Login
 
 ./startServer.sh server1
 
-pwd :  see current location
+pwd :  see current location     
+
 ls -lrt : list the files
